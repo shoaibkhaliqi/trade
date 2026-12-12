@@ -15465,3 +15465,34 @@
 | Bar | 2026-12-11 14:00:00+00:00 |
 
 ---
+
+## Forward Signals — 2026-12-12 07:27 UTC
+
+### SOLUSDT (source: binance)
+| | |
+|---|---|
+| Close | $57.99 |
+| Primary | HOLD |
+| P(win) | 0.504 |
+| **Signal** | **HOLD** |
+| Bar | 2026-12-12 07:00:00+00:00 |
+
+### ETHUSDT (source: binance)
+| | |
+|---|---|
+| Close | $1,463.20 |
+| Primary | HOLD |
+| P(win) | 0.348 |
+| **Signal** | **HOLD** |
+| Bar | 2026-12-12 07:00:00+00:00 |
+
+### BTCUSDT (source: binance)
+| | |
+|---|---|
+| Close | $47,623.64 |
+| Primary | HOLD |
+| P(win) | 0.361 |
+| **Signal** | **HOLD** |
+| Bar | 2026-12-12 07:00:00+00:00 |
+
+---
