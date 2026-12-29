@@ -17294,3 +17294,34 @@
 | Bar | 2026-12-29 07:00:00+00:00 |
 
 ---
+
+## Forward Signals — 2026-12-29 16:20 UTC
+
+### SOLUSDT (source: okx)
+| | |
+|---|---|
+| Close | $59.54 |
+| Primary | HOLD |
+| P(win) | 0.454 |
+| **Signal** | **HOLD** |
+| Bar | 2026-12-29 16:00:00+00:00 |
+
+### ETHUSDT (source: okx)
+| | |
+|---|---|
+| Close | $1,541.88 |
+| Primary | HOLD |
+| P(win) | 0.376 |
+| **Signal** | **HOLD** |
+| Bar | 2026-12-29 16:00:00+00:00 |
+
+### BTCUSDT (source: okx)
+| | |
+|---|---|
+| Close | $48,139.30 |
+| Primary | HOLD |
+| P(win) | 0.454 |
+| **Signal** | **HOLD** |
+| Bar | 2026-12-29 16:00:00+00:00 |
+
+---
